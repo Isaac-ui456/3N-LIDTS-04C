@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "3N-LIDTS-04C", "3N-LIDTS-04C\3N-LIDTS-04C.csproj", "{0FBE0C6C-2FDB-430C-AF3A-5E8A8942BCA3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0FBE0C6C-2FDB-430C-AF3A-5E8A8942BCA3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0FBE0C6C-2FDB-430C-AF3A-5E8A8942BCA3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0FBE0C6C-2FDB-430C-AF3A-5E8A8942BCA3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0FBE0C6C-2FDB-430C-AF3A-5E8A8942BCA3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
