@@ -8,11 +8,14 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using MySql.Data.MySqlClient;
+
 
 namespace _3N_LIDTS_04C
 {
     public partial class Form1 : Form
     {
+        string ConexionSQL = "Server=localhost;Port=3306;Database=programación;Uid=root;Pwd=1234;";
         public Form1()
         {
             InitializeComponent();
